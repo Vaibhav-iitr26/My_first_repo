@@ -1,0 +1,11 @@
+Git Upload steps
+
+1. git init --> Initialize local git repository
+
+2. git add filename --> files you want to upload. (If you want to upload all the files and folders from current directory write > git add .) 
+
+3. git commit -m "comment" --> Record the change you are doing with this upload
+
+4. git remote add origin [remote_repository_URL] --> Connect your local repository to the remote repository
+
+5. git push -u origin main --> Push your local commits to the remote repository
